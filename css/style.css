@@ -30,7 +30,7 @@ nav a{border-bottom:3px solid transparent}nav a:hover,nav a[aria-current]{border
 .hero{background:var(--azzurro);color:#06284f}.hero .w{padding-top:clamp(28px,5vw,60px);display:flex;gap:32px;align-items:flex-end;justify-content:space-between}
 .hero h1{max-width:12ch;font-size:clamp(38px,7.4vw,88px);line-height:.98}
 .hero p{font-size:clamp(18px,2vw,21px);line-height:1.45;max-width:42ch}
-.hero img{width:clamp(120px,22vw,260px);aspect-ratio:4/5;object-fit:cover;flex:none;border-radius:16px 16px 0 0}
+.hero img{width:clamp(110px,17vw,200px);height:auto;aspect-ratio:4/5;object-fit:cover;flex:none;border-radius:16px;border:4px solid #fff}
 #ground{display:block;width:100%;height:clamp(340px,46vw,500px)}
 .ctl{background:var(--navy);color:#fff}.ctl .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-block:16px}
 .ctl .btn{background:var(--sun);color:#06284f}.ctl .btn:hover{background:#ffe09a}.ctl p{margin:0;flex:1 1 300px;font-size:16px}.ctl a{color:#8fdcff}
@@ -52,5 +52,5 @@ svg text{font:600 14px Figtree,sans-serif}
 .cols{columns:2;column-gap:56px}.cols li{break-inside:avoid}
 footer{background:var(--navy);color:#fff;padding-block:52px 40px}footer a{color:#8fdcff}footer .half{align-items:start}footer p{margin:.4em 0}
 footer ul{list-style:none;padding:0;margin:0;columns:2}footer li{margin:0 0 .7em;break-inside:avoid}
-@media(max-width:760px){.two,.half,.topic,.go{grid-template-columns:minmax(0,1fr)}.topic:nth-child(even) svg{order:0}.cols{columns:1}.log li{grid-template-columns:66px 34px minmax(0,1fr);gap:0 14px}.log .d{font-size:14px}.pub{grid-template-columns:50px minmax(0,1fr);gap:10px}.facts li{grid-template-columns:84px minmax(0,1fr)}nav{gap:0 16px}}
+@media(max-width:760px){.hero .w{flex-direction:column-reverse;align-items:flex-start;gap:20px}.two,.half,.topic,.go{grid-template-columns:minmax(0,1fr)}.topic:nth-child(even) svg{order:0}.cols{columns:1}.log li{grid-template-columns:66px 34px minmax(0,1fr);gap:0 14px}.log .d{font-size:14px}.pub{grid-template-columns:50px minmax(0,1fr);gap:10px}.facts li{grid-template-columns:84px minmax(0,1fr)}nav{gap:0 16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
